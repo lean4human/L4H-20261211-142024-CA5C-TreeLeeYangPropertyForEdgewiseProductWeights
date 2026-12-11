@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-142024-CA5C-TreeLeeYangPropertyForEdgewiseProductWeights",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $T=(V,E)$ be a finite tree with at least two edges. For each edge $i\\in E$, choose an ordering $(s_i,t_i)$ of its two endpoints, an integer $n_i\\ge 2$, and a function $w_i:\\{1,\\ldots,n_i-1\\}\\to\\mathbb R_{>0}$. Write\n$$\\mathcal K=\\prod_{i\\in E}\\{1,\\ldots,n_i-1\\},\\qquad \\rho(k)=\\prod_{i\\in E}w_i(k_i)\\quad(k\\in\\mathcal K).$$\nFor each split vector $k=(k_i)_{i\\in E}\\in\\mathcal K$, assign $k_i$ to $s_i$ and $n_i-k_i$ to $t_i$. The mass at vertex $v\\in V$ is\n$$m_v(k)=\\sum_{i:s_i=v}k_i+\\sum_{i:t_i=v}(n_i-k_i).$$\nFor a spin configuration $\\sigma:V\\to\\{0,1\\}$, let\n$$d(\\sigma)=\\#\\{i\\in E:\\sigma(s_i)\\ne\\sigma(t_i)\\}.$$\nHere spin $1$ means up. For a real parameter $\\tau\\in[-1,1]$, define the polynomial\n$$P(\\tau,x)=\\sum_{k\\in\\mathcal K}\\left(\\prod_{i\\in E}w_i(k_i)\\right)\\sum_{\\sigma:V\\to\\{0,1\\}}\\tau^{d(\\sigma)}x^{\\sum_{v:\\sigma(v)=1}m_v(k)}.$$\nDoes the Lee–Yang property hold for every such tree, choice of edge totals and strictly positive edge weight functions, and every allowed $\\tau$? That is, must every $z\\in\\mathbb C$ satisfying $P(\\tau,z)=0$ have $|z|=1$?",
+          "title": "Lee–Yang property for trees with edgewise product weights",
+          "value": "The question isolates independent edge splits within the generalized Ising model. It asks whether positivity and edgewise factorization of split weights preserve the Lee–Yang property despite the failure of the arbitrary joint-weight conjecture."
+        },
+        "zh": {
+          "statement": "设 $T=(V,E)$ 为至少有两条边的有限树。对每条边 $i\\in E$，任取其两个端点的次序 $(s_i,t_i)$、整数 $n_i\\ge 2$ 以及函数 $w_i:\\{1,\\ldots,n_i-1\\}\\to\\mathbb R_{>0}$。记\n$$\\mathcal K=\\prod_{i\\in E}\\{1,\\ldots,n_i-1\\},\\qquad \\rho(k)=\\prod_{i\\in E}w_i(k_i)\\quad(k\\in\\mathcal K).$$\n对每个拆分向量 $k=(k_i)_{i\\in E}\\in\\mathcal K$，将 $k_i$ 分配给端点 $s_i$，将 $n_i-k_i$ 分配给端点 $t_i$。顶点 $v\\in V$ 的质量定义为\n$$m_v(k)=\\sum_{i:s_i=v}k_i+\\sum_{i:t_i=v}(n_i-k_i).$$\n对任意自旋构型 $\\sigma:V\\to\\{0,1\\}$，记\n$$d(\\sigma)=\\#\\{i\\in E:\\sigma(s_i)\\ne\\sigma(t_i)\\}.$$\n其中自旋 $1$ 表示向上。对于实参数 $\\tau\\in[-1,1]$，定义多项式\n$$P(\\tau,x)=\\sum_{k\\in\\mathcal K}\\left(\\prod_{i\\in E}w_i(k_i)\\right)\\sum_{\\sigma:V\\to\\{0,1\\}}\\tau^{d(\\sigma)}x^{\\sum_{v:\\sigma(v)=1}m_v(k)}.$$\n对所有这样的树、边总量、严格正的逐边权函数及允许的 $\\tau$，该多项式是否具有 Lee–Yang 性质？即每个满足 $P(\\tau,z)=0$ 的 $z\\in\\mathbb C$ 是否必有 $|z|=1$？",
+          "title": "逐边乘积权重下树多项式的 Lee–Yang 性质",
+          "value": "此子问考察广义 Ising 模型中各边拆分相互独立的情形，检验在任意联合权重猜想已被否证的背景下，严格正性和逐边乘积分解能否保证 Lee–Yang 性质。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Bartomeu Fiol",
+          "Jairo Martínez-Montoya",
+          "Alan Rios Fukelman"
+        ],
+        "locator": "Fiol, Martínez-Montoya and Rios Fukelman, Section Two, subsection Two, Equation Two dot Thirty and Conjecture One. The product-weight subquestion appears in the fixed Trureturing dossier, Triage, lines two hundred thirty-eight to two hundred forty-seven, especially Product-weight version, open.",
+        "path": "README.md",
+        "prior_credit": "Fiol, Martínez-Montoya and Rios Fukelman introduced the weighted tree polynomial and proposed the general joint-weight conjecture in 2020. The edgewise product restriction is recorded as a separate residual question in the Trureturing dossier. Its individual proposer names are unspecified in the fixed source. The original authors also established the one-edge case.",
+        "revision": "4f5b8bc7101e4c58a50569628088ec981ccacdd3",
+        "sha256": "a677b84c73a8d50512271966f045f1f2300855786a956f0a54ffc47c83b61e80"
+      },
+      "state": "preparing",
+      "target_digest": "602472d94cab0e115c7fe70cb618868d1e88def16d83c25cdee781cb949f54c5"
+    }
+  }
 }
